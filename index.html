@@ -1,0 +1,60 @@
+    <!DOCTYPE html>
+    <html lang="ar" dir="rtl">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>نوّاره | Nawwara</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    
+    <body>
+    <header><div class="wrap hd">
+    <a class="logo" href="#top" id="top" style="text-decoration:none"><span id="lg"></span><span data-i="brand"></span></a>
+    <nav class="nv" aria-label="Sections"><a href="#shop" data-i="nvP"></a><a href="#bundles" data-i="nvR"></a><a href="#about" data-i="nvA"></a><a href="#blog" data-i="nvB"></a></nav>
+    <div class="ctl"><select id="hc" class="pill" data-a="ctry" aria-label="Country"></select><button class="pill" data-a="lang" id="lb" aria-label="Language">EN</button><button class="pill cartbtn" data-a="open" aria-label="Cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 7H6"/></svg><span class="cnt" id="hn">0</span></button></div>
+    </div></header>
+
+    <section class="hero"><div class="wrap">
+    <h1 data-i="heroT"></h1>
+    <p data-i="heroP"></p>
+    <a class="btn" href="#shop" data-i="shop"></a>
+    </div></section>
+
+    <div class="wrap">
+    <section class="pick"><h2 data-i="ctT"></h2><p data-i="ctP"></p><div class="cs" id="cs"></div></section>
+    <div class="tools" id="shop">
+        <label class="sb"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" data-ip="search" aria-label="Search"></label>
+        <div class="chips" id="chips"></div>
+    </div>
+    <main class="grid anim" id="grid"></main>
+
+    <section class="sec" id="bundles"><h2 data-i="buT"></h2><p data-i="buP"></p><div class="bundles" id="bgrid"></div></section>
+
+    <section class="sec" id="about"><h2 data-i="aboutT"></h2><p data-i="aboutP"></p></section>
+    <section class="sec" id="blog"><h2 data-i="blogT"></h2><p data-i="blogP"></p><div class="posts" id="posts"></div></section>
+    </div>
+
+    <footer><div class="wrap">
+    <div class="logo"><span id="fl"></span><span data-i="brand"></span></div>
+    <p data-i="aboutS"></p>
+    <a class="btn" id="fwa" target="_blank" rel="noopener" data-i="contact"></a>
+    <p style="font-size:.8rem;opacity:.7">© <span id="yr"></span> <span data-i="brand"></span> — <span data-i="rights"></span></p>
+    </div></footer>
+
+    <a class="fwa" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.400 0 .500l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg></a>
+
+    <button id="bar" data-a="open"><span id="bn"></span><b id="bt"></b></button>
+    <div class="ov" id="ov" data-a="close"></div>
+    <aside id="dr" role="dialog" aria-modal="true" aria-label="Cart">
+    <div class="dh"><h3 data-i="cartT"></h3><button class="pill" style="background:#f3efe4;color:#000;border:0;width:44px;justify-content:center;padding:0" data-a="close" aria-label="Close">✕</button></div>
+    <div class="dl" id="dl"></div>
+    <div class="df" id="df"></div>
+    </aside>
+
+    <div id="pd" aria-modal="true" role="dialog"></div>
+    <div id="bp" aria-modal="true" role="dialog"></div>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
